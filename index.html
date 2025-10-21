@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego de Memoria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🧠 Juego de Memoria</h1>
+        
+        <div class="stats">
+            <div class="stat-item">
+                <span class="stat-label">Movimientos:</span>
+                <span id="moves" class="stat-value">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Tiempo:</span>
+                <span id="timer" class="stat-value">00:00</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Pares encontrados:</span>
+                <span id="pairs" class="stat-value">0/6</span>
+            </div>
+        </div>
+
+        <div id="game-board" class="game-board">
+            <!-- Las cartas se generarán dinámicamente con JavaScript -->
+        </div>
+
+        <button id="restart-btn" class="restart-btn">🔄 Reiniciar Juego</button>
+
+        <div id="victory-modal" class="modal">
+            <div class="modal-content">
+                <h2>🎉 ¡Felicitaciones!</h2>
+                <p>Has completado el juego</p>
+                <p id="final-stats"></p>
+                <button id="play-again-btn" class="play-again-btn">Jugar de nuevo</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
